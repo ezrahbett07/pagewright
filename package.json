@@ -1,0 +1,38 @@
+{
+  "name": "pagewright",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@8.15.0",
+  "scripts": {
+    "dev": "turbo run dev --filter=pagewright-web --filter=pagewright-api",
+    "dev:web": "pnpm --filter pagewright-web dev",
+    "dev:api": "pnpm --filter pagewright-api dev",
+    "build": "turbo run build",
+    "start": "turbo run start",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "db:generate": "turbo run db:generate",
+    "db:migrate": "turbo run db:migrate",
+    "db:deploy": "turbo run db:deploy",
+    "db:push": "turbo run db:push",
+    "db:studio": "turbo run db:studio",
+    "db:seed": "tsx prisma/seed.ts",
+    "verify:e2e": "node scripts/verify-e2e.mjs",
+    "postinstall": "node scripts/postinstall.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "@embedded-postgres/windows-x64": "19.0.0-beta.20",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "20.17.0",
+    "embedded-postgres": "19.0.0-beta.20",
+    "prisma": "6.19.3",
+    "tsx": "^4.22.3",
+    "turbo": "^2.9.16",
+    "typescript": "5.9.3"
+  }
+}
